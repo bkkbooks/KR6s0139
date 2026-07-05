@@ -18,9 +18,9 @@ editions:
 - short: A
 assets:
   parts:
-  - {seq: 0, filename: KR6s0139_000.yaml, hash: 'sha256:66899f525b2279136aef0a761461825101554f5cb97775f847727166e4e1db86'}
+  - {seq: 0, filename: KR6s0139_000.yaml, hash: 'sha256:a193ef56d5e5311fcf1bf8c29dc13469a77ceccac756cb36647d208c2d204f35'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6s0139_000.markers.yaml, hash: 'sha256:4580be917f6f4998b41dd5ed2f919b21fe8e61be128a2e4b32b94d04216fa880'}
+  - {seq: 0, role: markers, filename: assets/KR6s0139_000.markers.yaml, hash: 'sha256:7979b0786fe0d8df32ce038d28bfd36267629d574c1d276ae75989293fb2fff5'}
 table_of_contents:
 - ref:
     seq: 0
@@ -222,7 +222,4 @@ table_of_contents:
   label: 後續譯出經論
   type: mulu
   level: 1
-hash: sha256:dbae9480fa7bae9aa3723dd8e942ff677640b2bb67cbfcfe1543e9b64e3efed2
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:baecb5999b37a7e3b5dc740c20ce62dd15927ac5023983cf1905e43edc32688b

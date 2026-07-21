@@ -19,15 +19,15 @@ metadata:
     short: A
 assets:
   parts:
-  - {seq: 0, filename: KR6s0139_000-A.yaml, hash: 'sha256:a193ef56d5e5311fcf1bf8c29dc13469a77ceccac756cb36647d208c2d204f35'}
+  - {seq: 0, filename: KR6s0139_000-A.yaml, hash: 'sha256:a983ee95f70cbed94d25a3a1e62b8abbf253b66271f47bd9095f7cda407fa828'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6s0139_000-A.markers.yaml, hash: 'sha256:feb1ed09e091e97eaf62b45059286fd064549c92c8e171a1ddf92b4f8cbc16fc'}
+  - {seq: 0, role: markers, filename: assets/KR6s0139_000-A.markers.yaml, hash: 'sha256:79acc5e6d185206f2aecdf296bcb292140f59bef266b425cf328afa53e4efd1e'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 舊入藏錄
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 小乘重單合譯經
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-3
     span:
-    - front
+    - body
     - 1580
     - 1580
   label: 小乘單譯經
@@ -57,7 +57,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-4
     span:
-    - front
+    - body
     - 1932
     - 1932
   label: 新入藏錄
@@ -67,7 +67,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-5
     span:
-    - front
+    - body
     - 1932
     - 1932
   label: 皇朝新翻藏乘統收錄上
@@ -77,7 +77,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-6
     span:
-    - front
+    - body
     - 3998
     - 3998
   label: 皇朝新翻藏乘統收錄下
@@ -87,7 +87,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-7
     span:
-    - front
+    - body
     - 4008
     - 4008
   label: 皇宋大中祥符法寶錄序文
@@ -97,7 +97,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-8
     span:
-    - front
+    - body
     - 4531
     - 4531
   label: 緫排新經入藏錄下
@@ -107,7 +107,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-9
     span:
-    - front
+    - body
     - 4621
     - 4621
   label: 大乘經
@@ -117,7 +117,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-10
     span:
-    - front
+    - body
     - 7723
     - 7723
   label: 大乘律
@@ -127,7 +127,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-11
     span:
-    - front
+    - body
     - 7736
     - 7736
   label: 大乘論
@@ -137,7 +137,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-12
     span:
-    - front
+    - body
     - 7942
     - 7942
   label: 小乘經
@@ -147,7 +147,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-13
     span:
-    - front
+    - body
     - 8651
     - 8651
   label: 小乘律
@@ -157,7 +157,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-14
     span:
-    - front
+    - body
     - 8756
     - 8756
   label: 聖賢集傳翻譯著撰
@@ -167,7 +167,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-15
     span:
-    - front
+    - body
     - 8764
     - 8764
   label: 西方聖賢集傳(梵本翻譯者)
@@ -177,7 +177,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-16
     span:
-    - front
+    - body
     - 9174
     - 9174
   label: 東土聖賢著撰
@@ -187,7 +187,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-17
     span:
-    - front
+    - body
     - 9220
     - 9220
   label: 太宗皇帝御製
@@ -197,7 +197,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-18
     span:
-    - front
+    - body
     - 9379
     - 9379
   label: 真宗皇帝御製
@@ -207,7 +207,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-19
     span:
-    - front
+    - body
     - 9413
     - 9413
   label: 高僧集傳
@@ -217,10 +217,10 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0139_A_000-mulu-20
     span:
-    - front
+    - body
     - 9584
     - 9584
   label: 後續譯出經論
   type: mulu
   level: 1
-hash: sha256:c44d89578511b47b16defc665580e13e5c444dcf407cba860194d047b23975ad
+hash: sha256:9b256bbc1c5f19a9713133763357276916120e175088af1903fb92ed148c5052
